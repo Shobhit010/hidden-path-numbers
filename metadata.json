@@ -1,0 +1,10 @@
+{
+  "name": "Hidden Path Numbers",
+  "description": "An elegant logic-based navigation puzzle where you decode directional clues to uncover a hidden path.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "Logic Puzzle",
+    "Grid Navigation",
+    "Procedural Generation"
+  ]
+}
